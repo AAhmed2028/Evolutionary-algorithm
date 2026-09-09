@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dskk73c7el5bu"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_5ajho"]
+load_path = "res://.godot/imported/platforms.png-9771f45dfaaaf4ed5a06a70cf79a4ee7.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mi635"]
+size = Vector2(32, 8)
+
+[node name="Platform" type="AnimatableBody2D" unique_id=102643975]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1622210882]
+texture = SubResource("CompressedTexture2D_5ajho")
+region_enabled = true
+region_rect = Rect2(16, 0, 32, 15)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1093805811]
+position = Vector2(0, -3)
+shape = SubResource("RectangleShape2D_mi635")
+one_way_collision = true

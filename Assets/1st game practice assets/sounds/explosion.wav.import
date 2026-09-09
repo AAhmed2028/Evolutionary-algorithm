@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://03np2v3vkm0a"
+path="res://.godot/imported/explosion.wav-9915fb7510a751ee2d6a90dfc5a1e337.sample"
+
+[deps]
+
+source_file="res://Assets/1st game practice assets/sounds/explosion.wav"
+dest_files=["res://.godot/imported/explosion.wav-9915fb7510a751ee2d6a90dfc5a1e337.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

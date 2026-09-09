@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bj6iqfwf1v3xh"]
+
+[ext_resource type="Script" uid="uid://cgivcih876oxe" path="res://scripts/kill_zone.gd" id="1_tuh0n"]
+
+[node name="Kill zone" type="Area2D" unique_id=416123610]
+collision_mask = 2
+script = ExtResource("1_tuh0n")
+
+[node name="Timer" type="Timer" parent="." unique_id=176303723]
+wait_time = 0.6
+one_shot = true
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
